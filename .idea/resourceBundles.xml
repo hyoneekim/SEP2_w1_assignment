@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ResourceBundleManager">
+    <file url="file://$PROJECT_DIR$/src/main/resources/LanguageBundle.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_en_US.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_fi_FI.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_jp_JP.properties" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_sv_SV.properties" />
+    <custom-resource-bundle>
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_en_US.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_fi_FI.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_ja_JP.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_sv_SE.properties" />
+      <base-name>LanguageBundle</base-name>
+    </custom-resource-bundle>
+    <custom-resource-bundle>
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_en_US.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_fi_FI.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_sv_SE.properties" />
+      <base-name>LanguageBundle</base-name>
+    </custom-resource-bundle>
+    <custom-resource-bundle>
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_en_US.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_fi_FI.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_ja_JP.properties" />
+      <file value="file://$PROJECT_DIR$/src/main/resources/LanguageBundle_sv_SE.properties" />
+      <base-name>LanguageBundle</base-name>
+    </custom-resource-bundle>
+  </component>
+</project>
