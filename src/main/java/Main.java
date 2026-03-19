@@ -7,7 +7,6 @@ public class Main {
 
     public static void main(String[] args) {
         boolean finished = false;
-        float total = 0;
 
             System.out.println("Please select a language:");
             System.out.println("1. English");
@@ -34,6 +33,7 @@ public class Main {
                     System.out.println("Invalid choice, defaulting to English.");
                     locale = new Locale("en", "US");
             }
+            Service service = new Service(locale);
         while (!finished) {
             ResourceBundle resourceBundle = ResourceBundle.getBundle("LanguageBundle", locale);
             String item = resourceBundle.getString("item");
@@ -44,20 +44,49 @@ public class Main {
             System.out.println("0. " + "exit");
 
             int itemNum = scanner.nextInt();
-            if (itemNum != 0) {
-            System.out.println(resourceBundle.getString("price") + ": \n");
-            float price = scanner.nextFloat();
-            System.out.println(resourceBundle.getString("quantity") + ": \n");
-            int quantity = scanner.nextInt();
-            float subTotal = price * quantity;
-                System.out.println(resourceBundle.getString("added") +".");
-                total += subTotal;
-                System.out.println(resourceBundle.getString("subtotal") + ": " + total);
-            }
-            else{
-                finished = true;
-                System.out.println(resourceBundle.getString("total") + ": " + total);
-                System.out.println(resourceBundle.getString("finish"));
+            switch (itemNum) {
+                case 1:
+                    Item itemEntity = new Item(resourceBundle.getString("item1"));
+                    System.out.println(resourceBundle.getString("price") + ": \n");
+                    itemEntity.setPrice(scanner.nextFloat());
+                    System.out.println(resourceBundle.getString("quantity") + ": \n");
+                    itemEntity.setQuantity(scanner.nextInt());
+                    service.addItemToCart(itemEntity);
+                    System.out.println(resourceBundle.getString("added") +".");
+                    service.calculateTotal();
+                    service.printCart();
+                    break;
+                case 2:
+                    Item itemEntity2 = new Item(resourceBundle.getString("item2"));
+                    System.out.println(resourceBundle.getString("price") + ": \n");
+                    itemEntity2.setPrice(scanner.nextFloat());
+                    System.out.println(resourceBundle.getString("quantity") + ": \n");
+                    itemEntity2.setQuantity(scanner.nextInt());
+                    service.addItemToCart(itemEntity2);
+                    System.out.println(resourceBundle.getString("added") +".");
+                    //service.calculateTotal();
+                    service.printCart();
+                    break;
+                case 3:
+                    Item itemEntity3 = new Item(resourceBundle.getString("item3"));
+                    System.out.println(resourceBundle.getString("price") + ": \n");
+                    itemEntity3.setPrice(scanner.nextFloat());
+                    System.out.println(resourceBundle.getString("quantity") + ": \n");
+                    itemEntity3.setQuantity(scanner.nextInt());
+                    service.addItemToCart(itemEntity3);
+                    System.out.println(resourceBundle.getString("added") +".");
+                    //service.calculateTotal();
+                    service.printCart();
+                    break;
+                case 0:
+                    finished = true;
+                    System.out.printf("%s : %.2f %s\n", resourceBundle.getString("total"),service.calculateTotal(), resourceBundle.getString("currency"));
+                    System.out.println(resourceBundle.getString("finish"));
+                    service.clearCart();
+                    break;
+                default:
+                    System.out.println(resourceBundle.getString("invalid"));
+
             }
 
 

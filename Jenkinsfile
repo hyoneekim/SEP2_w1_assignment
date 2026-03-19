@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         PATH = "/opt/homebrew/bin:/usr/local/bin:${env.PATH}"
-        DOCKERHUB_REPO = 'hyoneekim/opt1'
+        DOCKERHUB_REPO = 'hyoneekim/opt2'
         DOCKER_IMAGE_TAG = "latest"
         DOCKERHUB_CREDENTIALS_ID = 'docker_hub'
     }
@@ -12,7 +12,7 @@ pipeline {
     stage('check') {
                         steps {
                         git branch: 'main',
-                         url: 'https://github.com/hyoneekim/spring26_SEP1_assignments.git'
+                         url: 'https://github.com/hyoneekim/SEP2_w1_assignment.git'
                         }
                 }
                     stage('build') {
